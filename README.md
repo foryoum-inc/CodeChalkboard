@@ -1,2 +1,2 @@
-# CodeChalkboard
+# CodeChalkboard™
 Bug report for CodeChalkboard™
